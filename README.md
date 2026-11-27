@@ -34,6 +34,7 @@ Welcome to the definitive, search-optimized index of **Knowledge Management Syst
   - [🔐 Privacy-First &amp; Encrypted Personal Note Suites](#-privacy-first--encrypted-personal-note-suites)
   - [🌱 Markdown Static Wikis, Digital Gardens &amp; CLI Tools](#-markdown-static-wikis-digital-gardens--cli-tools)
 - [📈 Star History](#-star-history)
+- [💖 Support &amp; Sponsorship](#-support--sponsorship)
 - [🤝 Contributing](#-contributing)
 
 ---
@@ -139,6 +140,25 @@ Static site generators (SSG), terminal-based assistants, and academic editors th
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Knowledge-Management-Personal-WIKI&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Knowledge-Management-Personal-WIKI&type=date&legend=top-left)
+
+---
+
+## 💖 Support &amp; Sponsorship
+
+Thank you so much for visiting and using this curated directory! If you found this list helpful for building your second brain, organizing your team's knowledge, or discovering open-source alternatives, please consider showing your support:
+
+- ⭐ **Star this repository** to help others discover it across GitHub.
+- 🍴 **Fork and share** the project with your friends, colleagues, and community.
+- ☕ **Buy me a coffee / Sponsor**: If you'd like to support ongoing maintenance and new curated additions, you can sponsor through the **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**!
+
+<p align="center">
+  <a href="https://github.com/sponsors/ishandutta2007">
+    <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github-sponsors" alt="Sponsor on GitHub" />
+  </a>
+  <a href="https://github.com/sponsors/ishandutta2007">
+    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
+  </a>
+</p>
 
 ---
 
